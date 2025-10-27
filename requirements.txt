@@ -1,0 +1,14 @@
+torch>=1.12
+torchvision
+torchtext
+torch-geometric>=2.0
+numpy
+scipy
+pandas
+scikit-learn
+biopython
+ripser    # or gudhi, persim; ripser for persistence diagrams
+persim    # for persistence image (optional)
+matplotlib
+tqdm
+pyyaml
